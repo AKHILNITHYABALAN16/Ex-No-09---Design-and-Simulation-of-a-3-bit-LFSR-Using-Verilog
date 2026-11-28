@@ -14,6 +14,7 @@ The aim is to design and simulate a **3-bit LFSR** using **Verilog HDL** and ver
 ---
 ## Circuit Diagram of 3bit LFSR
 
+<img width="199" height="105" alt="image" src="https://github.com/user-attachments/assets/bd538de4-dd64-4261-805e-418ba670ac4e" />
 
 
 
@@ -125,7 +126,8 @@ endmodule
 
 ## Truth Table for 3-Bit LFSR
 
-![image](https://github.com/user-attachments/assets/567af4cf-875d-448b-b616-40e450d5bbde)
+<img width="426" height="266" alt="image" src="https://github.com/user-attachments/assets/46fad997-e162-429f-bb57-fb5811507116" />
+
 
 
 ## Simulation Results
